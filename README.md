@@ -1,1 +1,77 @@
-# inside_mind_of_ai
+# Inside the Mind of AI
+### Interviewing the Algorithm — Understanding My Intelligent Reasoning Partner
+
+**An educational journey by Alejandro Reynoso · December 2026**
+
+[**Enter the learning platform →**](https://alexdibol.github.io/inside_mind_of_ai/)
+
+## Why this project?
+
+Every time we consult a large language model (LLM), a remarkable computational process takes place between our question and its answer. Yet most professionals encounter only the finished response. What makes that response possible? Where does the model's knowledge come from? How is it trained? How does it generate an answer, and what are the limits of its reasoning?
+
+*Inside the Mind of AI* begins with an unusual pedagogical approach: interviewing the AI itself. Using Claude Haiku 5.5 as the subject of the conversation, the collection develops an increasingly detailed exploration of language models, moving from an accessible illustrated interview to conceptual analysis and executable experiments.
+
+The objective is not to turn every professional into an AI engineer. It is to equip professionals with the intellectual tools to collaborate with AI intelligently, critically and responsibly.
+
+## The seven levels of the learning journey
+
+| Level | Material | Purpose |
+| --- | --- | --- |
+| 01 | [The comic strip](https://alexdibol.github.io/inside_mind_of_ai/#level-comics) | An illustrated encounter with the reasoning partner, in English and Spanish. |
+| 02 | [The comic handbook](https://alexdibol.github.io/inside_mind_of_ai/#level-comic-handbook) | A more detailed visual explanation, in English and Spanish. |
+| 03 | [The professional handbook](https://alexdibol.github.io/inside_mind_of_ai/#level-handbook) | The *Reasoning Partner Handbook*, an English-language guide to the model's mechanisms and limitations. |
+| 04 | [The monograph](https://alexdibol.github.io/inside_mind_of_ai/#level-monograph) | The complete intellectual treatment and a condensed executive edition. |
+| 05 | [The audio classroom](https://alexdibol.github.io/inside_mind_of_ai/#level-audio) | Full audio lectures in English and Spanish. |
+| 06 | [The professional podcast](https://alexdibol.github.io/inside_mind_of_ai/#level-podcast) | Conversations about the implications of LLMs for financial practice, in both languages. |
+| 07 | [The Colab laboratory](https://alexdibol.github.io/inside_mind_of_ai/#level-lab) | Six computational notebooks that translate conceptual explanations into hands-on examples and simulations. |
+
+## From explanation to experimentation
+
+The computational laboratory is organised around an integrated introductory notebook and five specialist investigations:
+
+| Notebook | Focus |
+| --- | --- |
+| NB0 — Complete Lab | A compact, integrated computational treatment of the monograph. |
+| NB1 — Architecture | Explore the computational machinery of language models. |
+| NB2 — Corpus | Examine the role of training data and the acquisition of linguistic patterns. |
+| NB3 — Training | Explore how models learn and how reasoning capabilities can be developed through training. |
+| NB4 — Inference | Examine how a trained model generates responses at the time of use. |
+| NB5 — Applications | Connect the underlying concepts to practical uses of intelligent reasoning partners. |
+
+Begin with NB0 for a consolidated understanding, then proceed through NB1–NB5 for greater depth. The notebooks are available through the landing page as IPYNB files for use in Google Colab or a compatible environment.
+
+## Professional responsibility
+
+Understanding AI is increasingly part of professional literacy. The collection is intended for executives, financial practitioners, researchers, educators and anyone whose work involves consequential interactions with language models.
+
+Three principles underpin the journey: understand the machinery, interrogate the output, and work responsibly. A fluent response is not necessarily a verified response. Important claims require independent checks, and consequential decisions remain subject to human judgment and accountability.
+
+## Method and limitations
+
+The interview is a pedagogical device, not an independent audit of Claude's proprietary architecture, training corpus, model weights or private reasoning. The educational materials distinguish established mechanisms from interpretive explanations and illustrative simulations. The notebooks are not replicas of the commercial model.
+
+The project is independent and does not imply endorsement by Anthropic. Materials were developed with AI assistance under the author's intellectual and editorial direction.
+
+## Repository and access
+
+This repository hosts the static educational landing page. The original learning materials are linked from Google Drive rather than stored as binaries in this repository. Drive sharing permissions apply; some resources may require sign-in or access authorization.
+
+```text
+inside_mind_of_ai/
+├── README.md
+└── docs/
+    ├── index.html
+    └── .nojekyll
+```
+
+The website is designed for GitHub Pages publication from the `main` branch and the `/docs` directory. No build step is required.
+
+## Author
+
+**Alejandro Reynoso**
+
+Copyright © 2026 Alejandro Reynoso. Third-party names and trademarks remain the property of their respective owners.
+
+---
+
+*The challenge is not simply to learn how to ask AI questions. It is to understand the nature of the intelligence with which we are collaborating.*
