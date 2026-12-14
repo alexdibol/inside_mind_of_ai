@@ -50,7 +50,19 @@ Three principles underpin the journey: understand the machinery, interrogate the
 
 The interview is a pedagogical device, not an independent audit of Claude's proprietary architecture, training corpus, model weights or private reasoning. The educational materials distinguish established mechanisms from interpretive explanations and illustrative simulations. The notebooks are not replicas of the commercial model.
 
-The project is independent and does not imply endorsement by Anthropic. Materials were developed with AI assistance under the author's intellectual and editorial direction.
+The project is independent and does not imply endorsement by Anthropic.
+
+## Generative AI disclosure, authorship and accountability
+
+**Disclosure of AI-assisted production.** Generative artificial intelligence tools were used in the preparation and production of some of the educational materials in this collection, including, where applicable, written explanations, illustrations, translations, audio presentations, computational examples and code. Their use supported the creative, analytical, editorial and technical production process.
+
+**Human authorship and intellectual agency.** The author, Alejandro Reynoso, retains intellectual agency, pedagogical direction and editorial control over the project. The conception of the educational journey, formulation of its questions, selection and organisation of topics, definition of learning objectives, supervision of the AI-assisted workflow and decisions concerning the final presentation remain the responsibility of the human author. Generative AI is a tool and collaborative aid, not an author or an independently accountable contributor.
+
+**Responsibility for the published materials.** The author assumes responsibility for the content, interpretations, editorial decisions and integrity of the materials presented. AI assistance does not transfer or diminish human accountability. Despite efforts to ensure quality and accuracy, the materials may contain errors, omissions, inaccuracies or limitations associated with generative AI and illustrative computational methods. Readers are encouraged to independently verify material claims, references and computational results.
+
+**Educational-use disclaimer.** These materials are provided for educational and research purposes only, on an as-is basis, without warranties of accuracy, completeness, reliability or fitness for a particular purpose. They do not constitute financial, investment, legal, regulatory or other professional advice. Illustrative simulations and code are not validated production systems and should be independently tested before operational use. Users should exercise their own professional judgment, protect confidential information and comply with applicable institutional policies and third-party terms.
+
+**Third-party rights and independence.** References to commercial models, platforms and products are for educational and descriptive purposes. Their names and trademarks remain the property of their respective owners. Their inclusion does not imply sponsorship, affiliation or endorsement. AI-assisted materials do not override applicable third-party intellectual property rights.
 
 ## Repository and access
 
