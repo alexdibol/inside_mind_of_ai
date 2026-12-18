@@ -13,7 +13,7 @@ Every time we consult a large language model (LLM), a remarkable computational p
 
 The objective is not to turn every professional into an AI engineer. It is to equip professionals with the intellectual tools to collaborate with AI intelligently, critically and responsibly.
 
-## The seven levels of the learning journey
+## The eight levels of the learning journey
 
 | Level | Material | Purpose |
 | --- | --- | --- |
@@ -24,6 +24,7 @@ The objective is not to turn every professional into an AI engineer. It is to eq
 | 05 | [The audio classroom](https://alexdibol.github.io/inside_mind_of_ai/#level-audio) | Full audio lectures in English and Spanish. |
 | 06 | [The professional podcast](https://alexdibol.github.io/inside_mind_of_ai/#level-podcast) | Conversations about the implications of LLMs for financial practice, in both languages. |
 | 07 | [The Colab laboratory](https://alexdibol.github.io/inside_mind_of_ai/#level-lab) | Six computational notebooks that translate conceptual explanations into hands-on examples and simulations. |
+| 08 | [Further study](https://alexdibol.github.io/inside_mind_of_ai/#further-study) | The Claude application, Haiku model and tool-use workflows. |
 
 ## From explanation to experimentation
 
@@ -52,6 +53,25 @@ The interview is a pedagogical device, not an independent audit of Claude's prop
 
 The project is independent and does not imply endorsement by Anthropic.
 
+## Further study
+
+### 2.1. [The Engine and the Vehicle](https://alexdibol.github.io/inside_mind_of_ai/further-study/engine-and-vehicle.html)
+
+Understand the distinction between the interchangeable model engine and the application that provides tools, context and orchestration.
+
+- [Handbook: The Engine and the Vehicle (PDF)](https://drive.google.com/file/d/1gP6rE8cPnphVoxWtXqLlCBegpV7cj28L/view)
+- [Monograph: The Engine and the Vehicle (PDF)](https://drive.google.com/file/d/1OYTaEZCN7hEqG-rcs4pJ-NfV4jsRTukY/view)
+- [Audio lecture: The Engine, the App, and the Loop (MP3)](https://drive.google.com/file/d/1onZAfTK4u0dP1Xqxec5KEnQ0mUMPG9Nq/view)
+
+### 2.2. [The Claude Toolbox](https://alexdibol.github.io/inside_mind_of_ai/further-study/claude-toolbox.html)
+
+Compare isolated models, vendor-provided tools and institutional tooling, then build a hands-on tool-use workflow.
+
+- [Handbook: The Claude Toolbox — short handbook (PDF)](https://drive.google.com/file/d/12QpdHw3gqKhIAa0kbSppuphUUGgrOtdY/view)
+- [Monograph: Teaching Machines to Use Tools (PDF)](https://drive.google.com/file/d/1QvuSbt5gKrTGkxf2PjF5PslxrDLyztU_/view)
+- [Audio lecture: How Training and Tools Build Agentic AI (M4A)](https://drive.google.com/file/d/1efew5f0uffUAjVtnVPGZRvBO50SqNaKv/view)
+- [Computational laboratory: Haiku Market Tools — illustrated (IPYNB)](https://drive.google.com/file/d/1fwGvNE-9WBmO-7aPQWgOE33S0m9u64CL/view)
+
 ## Generative AI disclosure, authorship and accountability
 
 **Disclosure of AI-assisted production.** Generative artificial intelligence tools were used in the preparation and production of some of the educational materials in this collection, including, where applicable, written explanations, illustrations, translations, audio presentations, computational examples and code. Their use supported the creative, analytical, editorial and technical production process.
@@ -73,6 +93,10 @@ inside_mind_of_ai/
 ├── README.md
 └── docs/
     ├── index.html
+    ├── logo.webp
+    ├── further-study/
+    │   ├── engine-and-vehicle.html
+    │   └── claude-toolbox.html
     └── .nojekyll
 ```
 
