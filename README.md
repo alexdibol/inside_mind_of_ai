@@ -62,6 +62,7 @@ Understand the distinction between the interchangeable model engine and the appl
 - [Handbook: The Engine and the Vehicle (PDF)](https://drive.google.com/file/d/1gP6rE8cPnphVoxWtXqLlCBegpV7cj28L/view)
 - [Monograph: The Engine and the Vehicle (PDF)](https://drive.google.com/file/d/1OYTaEZCN7hEqG-rcs4pJ-NfV4jsRTukY/view)
 - [Audio lecture: The Engine, the App, and the Loop (MP3)](https://drive.google.com/file/d/1onZAfTK4u0dP1Xqxec5KEnQ0mUMPG9Nq/view)
+- [Computational laboratory: Claude App vs. Haiku Engine (IPYNB)](https://drive.google.com/file/d/1uH8VNzEaLsDdW_VGTjtjlT1wHO--UZCm/view)
 
 ### 2.2. [The Claude Toolbox](https://alexdibol.github.io/inside_mind_of_ai/further-study/claude-toolbox.html)
 
